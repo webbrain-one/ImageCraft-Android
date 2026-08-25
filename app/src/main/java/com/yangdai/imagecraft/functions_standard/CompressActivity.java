@@ -39,9 +39,6 @@ public class CompressActivity extends BaseImageProcessingActivity {
         if (bitmap != null) {
             try {
                 Bitmap compressedBitmap = isAuto ? BitmapUtils.compressBitmap(bitmap, type) : BitmapUtils.compressBitmap(bitmap, type, size);
-                if (type == ImageType.PNG) {
-                    type = ImageType.WEBP;
-                }
                 if (compressedBitmap != null) {
                     // 保存更改后的图像
                     BitmapUtils.saveImage2(compressedBitmap, viewModel.getContext(), type, bitmapDecoder.getName());
