@@ -1,3 +1,5 @@
+
+
 - [English](README.md)
 - [中文](README_zh.md)
 
@@ -63,7 +65,7 @@ Main features:
 
 - Image batch format conversion: Support conversion between JPEG, PNG, WEBP and other mainstream formats. File format is no longer an issue.
 
-- PDF to image: Save each page in the PDF file as a image, no need to take screenshots one by one.
+- PDF to image: Save each page in the PDF file as an image, no need to take screenshots one by one.
 
 - Image to PDF: Save the selected single or multiple images as one or more PDF files.
 
